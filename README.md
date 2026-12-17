@@ -22,8 +22,8 @@
 ## 🚀 Quick Start
 
 ```bash
-git clone [https://github.com/your-username/your-repo.git](https://github.com/raiful117/OB56-FF-GUEST-GEN.git)
-cd your-repo
+git clone https://github.com/raiful117/OB56-FF-GUEST-GEN.git
+cd OB56-FF-GUEST-GEN
 pip install aiohttp cryptography
 python3 main.py
 ```
